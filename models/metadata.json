@@ -1,0 +1,13 @@
+{
+    "model": "GradientBoostingClassifier",
+    "version": "1.0.0",
+    "features": [
+        "mean radius",
+        "mean texture",
+        "mean perimeter",
+        "mean area",
+        "mean smoothness"
+    ],
+    "accuracy": 0.9123,
+    "training_date": "2026-12-28T19:41:52.818012"
+}
